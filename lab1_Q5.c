@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+#include <stdlib.h>
 void mergeArrays(int *A, int n1, int *B, int n2)
 {
     int *C = (int *)malloc((n1 + n2) * sizeof(int));
